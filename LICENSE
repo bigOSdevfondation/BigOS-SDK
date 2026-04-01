@@ -1,0 +1,6 @@
+BIGOS PUBLIC LICENSE (BPL) - Version 1.0
+Copyright (c) 2026 BigOS Dev Foundation
+
+1. Permission is granted to use these tools to build software for BigOS.
+2. Reverse engineering of the BELF format or the Kernel is strictly prohibited.
+3. Redistribution of modified SDK tools must keep this license intact.
